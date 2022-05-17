@@ -1,1 +1,1 @@
-Welcome to the bluebell_garden wiki!
+Welcome to the bluebell Garden wiki!
